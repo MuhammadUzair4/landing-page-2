@@ -1,0 +1,108 @@
+.feature-section {
+  padding: 60px 40px;
+  background-color: #fff;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.specialists {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  width: 230px;
+  text-align: center;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.card .icon {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.card.active {
+  background-color: #187bff;
+  color: white;
+  border-color: #187bff;
+}
+
+.card.active p {
+  color: white;
+}
+
+.why-choose-us {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.why-choose-us img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.choose-content h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.choose-content ul {
+  padding-left: 0;
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.choose-content li {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.learn-more {
+  color: #187bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .specialists {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .why-choose-us {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .choose-content ul {
+    padding-left: 0;
+  }
+}
